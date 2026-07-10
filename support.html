@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>サポート — いびきミル</title>
+<style>
+  :root{
+    color-scheme: dark;
+    --bg:#0E1420; --surface:#182230; --fg:#F2EDE4; --muted:#9AA5B4;
+    --border:#2A3646; --accent:#2AA79B; --accent-fg:#06201D; --ring:#2AA79B;
+    --space-1:8px; --space-2:16px; --space-3:24px; --space-4:32px; --space-5:48px;
+    --radius-md:14px;
+    --font-body:"Hiragino Sans","Hiragino Kaku Gothic ProN",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--fg);
+    font-family:var(--font-body);font-size:16px;line-height:1.7;}
+  main{max-width:65ch;margin-inline:auto;padding:var(--space-4) var(--space-3) var(--space-5);}
+  h1{font-size:28px;line-height:1.25;margin:0 0 var(--space-1);}
+  h2{font-size:20px;line-height:1.3;margin:var(--space-4) 0 var(--space-2);
+    border-top:1px solid var(--border);padding-top:var(--space-3);}
+  h3{font-size:17px;margin:var(--space-3) 0 var(--space-1);}
+  .lead{color:var(--muted);margin-bottom:var(--space-3);}
+  .muted{color:var(--muted);}
+  a{color:var(--accent);}
+  a:focus-visible{outline:2px solid var(--ring);outline-offset:2px;}
+  ul{padding-left:1.25em;}
+  li{margin:var(--space-1) 0;}
+  .card{background:var(--surface);border:1px solid var(--border);
+    border-radius:var(--radius-md);padding:var(--space-2) var(--space-3);margin:var(--space-2) 0;}
+  footer{margin-top:var(--space-5);color:var(--muted);font-size:14px;
+    border-top:1px solid var(--border);padding-top:var(--space-3);}
+</style>
+</head>
+<body>
+<main>
+  <h1>いびきミル サポート</h1>
+  <p class="lead">枕元に置くだけで使える、いびき記録アプリのサポートページです。</p>
+
+  <h2>使い方</h2>
+  <ol>
+    <li>「今夜」タブの「計測をはじめる」を押します。</li>
+    <li>iPhone を充電ケーブルにさして、顔から腕1本分ほど離して枕元に置きます。</li>
+    <li>朝、画面下部を横にスワイプして計測を停止します。</li>
+    <li>「いびきレベル」とタイムライン、録音サンプルで一晩を振り返れます。</li>
+  </ol>
+
+  <h2>よくある質問</h2>
+
+  <div class="card">
+    <h3>録音した音声は外部に送られますか？</h3>
+    <p>いいえ。録音・解析・保存はすべて端末内で完結し、外部に送信されません。アカウント登録も不要です。</p>
+  </div>
+  <div class="card">
+    <h3>電池が心配です</h3>
+    <p>充電ケーブルにさしながらの計測をおすすめします。いびきを検出した瞬間だけを保存するため、容量の消費も抑えられます。</p>
+  </div>
+  <div class="card">
+    <h3>いびき以外の音が記録されました</h3>
+    <p>エアコンや同室のかたの音などは自動で仕分けられます。間違って記録された音は、サンプルを左にスワイプして「これは違う」で除外でき、いびきレベルはその場で計算し直されます。</p>
+  </div>
+  <div class="card">
+    <h3>録音を削除したい</h3>
+    <p>アプリ内の「設定 &gt; ストレージ管理」から、いつでも削除できます。保存容量の上限を超えると、古い・レベルの低い夜の音声から自動で削除されます（直近7夜は保護）。</p>
+  </div>
+  <div class="card">
+    <h3>「いびきミル Pro」について</h3>
+    <p>買い切り（月額課金なし）です。一度の購入で、履歴の無制限保存・対策くらべ・受診準備レポートなどが使えます。購入の復元は Paywall 画面の「購入を復元」から行えます。</p>
+  </div>
+
+  <h2>お問い合わせ</h2>
+  <p>ご意見・不具合のご報告は、次の連絡先までお願いします。アプリ内「設定 &gt; 開発者に感想を送る」からも送信できます。</p>
+  <p><a href="mailto:nurseworks.info@gmail.com">nurseworks.info@gmail.com</a></p>
+
+  <h2>関連</h2>
+  <p><a href="privacy-policy.html">プライバシーポリシー</a></p>
+
+  <footer>
+    © 2026 いびきミル. 本アプリは医療機器ではなく、疾病の診断・治療・予防を目的としていません。いびきや睡眠について気になることがある場合は、医療機関にご相談ください。
+  </footer>
+</main>
+</body>
+</html>
